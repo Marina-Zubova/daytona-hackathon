@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "paper_count": 3,
+    "per_paper": [
+      {
+        "source_file": "AI powered UX.pdf",
+        "title": "Designerly Understanding: Information Needs for Model Transparency to Support Design Ideation for AI-Powered User Experience",
+        "methodology": "Interviewing 23 UX practitioners and a scenario-based design task",
+        "findings": [
+          "UX designers face challenges understanding AI technologies, such as pre-trained language models.",
+          "Design ideation around pre-trained models can be supported through model transparency.",
+          "Designers' information needs for understanding a model can be pinpointed through comprehensive categories of information."
+        ],
+        "limitations": [
+          "The study only interviewed 23 UX practitioners, which may not be representative of the entire UX design community.",
+          "The study focused on pre-trained models, but may not generalize to other types of AI technologies."
+        ],
+        "keywords": [
+          "AI design",
+          "AI transparency",
+          "AI documentation",
+          "explainability",
+          "pre-trained models"
+        ],
+        "summary": "UX designers face challenges understanding AI technologies, and the paper explores whether frameworks for transparent model reporting can support design ideation with pre-trained models.",
+        "confidence": 0.8
+      },
+      {
+        "source_file": "ai in automated ux.pdf",
+        "title": "AI in Automated and Remote UX Evaluation: A Systematic Review",
+        "methodology": "Systematic Review",
+        "findings": [
+          "AI technologies such as machine learning, large language models, and generative AI enhance UX evaluation practices.",
+          "Explainable AI (XAI) methods improve the transparency of UX insights.",
+          "Domain adaptation and transfer learning improve generalizability across platforms, demographics, and task contexts."
+        ],
+        "limitations": [
+          "AI models often function as opaque 'black boxes', raising concerns about transparency, hallucinated outputs, contextual misinterpretation, and data bias.",
+          "AI models require human oversight through human-in-the-loop mechanisms to mitigate risks such as hallucinations and contextual misinterpretation.",
+          "AI models can be opaque 'black boxes', data privacy concerns, bias, and lack of explainability persist, and UX decision-making may be misled if not rigorously validated."
+        ],
+        "keywords": [
+          "artifcial intelligence (AI)",
+          "automated usability evaluation",
+          "explainable AI",
+          "human–computer interaction (HCI)",
+          "multimodal data",
+          "remote usability testing",
+          "usability testing",
+          "user experience (UX) evaluation"
+        ],
+        "summary": "This systematic literature review examines the integration of artifcial intelligence (AI) into automated and remote usability and user experience (UX) evaluation methods.",
+        "confidence": 0.8
+      },
+      {
+        "source_file": "overview of automated ux papers.pdf",
+        "title": "Automated User Experience (UX) Testing for Mobile Application: Strengths and Limitations",
+        "methodology": "Automated UX evaluation",
+        "findings": [
+          "Automated UX evaluation can bring up to $100 in return for every dollar spent.",
+          "Automated UX evaluation can help identify users' behavior through quantitative data.",
+          "Automated UX evaluation can save time and efforts of evaluators."
+        ],
+        "limitations": [
+          "Automated UX evaluation may not cover subjective measurements, such as user satisfaction.",
+          "Automated UX evaluation may not be directly applicable to all types of applications, such as desktop computer applications."
+        ],
+        "keywords": [
+          "user experience (UX)",
+          "automated UX evaluation",
+          "UX evaluation",
+          "moderated UX evaluation",
+          "mobile applications"
+        ],
+        "summary": "This study aims to discuss the literature in automated UX evaluation and to highlight the UX measurements that merit further investigation.",
+        "confidence": 0.8
+      }
+    ],
+    "top_keywords": [
+      {
+        "keyword": "AI design",
+        "count": 1
+      },
+      {
+        "keyword": "AI transparency",
+        "count": 1
+      },
+      {
+        "keyword": "AI documentation",
+        "count": 1
+      },
+      {
+        "keyword": "explainability",
+        "count": 1
+      },
+      {
+        "keyword": "pre-trained models",
+        "count": 1
+      },
+      {
+        "keyword": "artifcial intelligence (AI)",
+        "count": 1
+      },
+      {
+        "keyword": "automated usability evaluation",
+        "count": 1
+      },
+      {
+        "keyword": "explainable AI",
+        "count": 1
+      },
+      {
+        "keyword": "human–computer interaction (HCI)",
+        "count": 1
+      },
+      {
+        "keyword": "multimodal data",
+        "count": 1
+      },
+      {
+        "keyword": "remote usability testing",
+        "count": 1
+      },
+      {
+        "keyword": "usability testing",
+        "count": 1
+      }
+    ],
+    "common_limitations": [
+      {
+        "limitation": "The study only interviewed 23 UX practitioners, which may not be representative of the entire UX design community.",
+        "count": 1
+      },
+      {
+        "limitation": "The study focused on pre-trained models, but may not generalize to other types of AI technologies.",
+        "count": 1
+      },
+      {
+        "limitation": "AI models often function as opaque 'black boxes', raising concerns about transparency, hallucinated outputs, contextual misinterpretation, and data bias.",
+        "count": 1
+      },
+      {
+        "limitation": "AI models require human oversight through human-in-the-loop mechanisms to mitigate risks such as hallucinations and contextual misinterpretation.",
+        "count": 1
+      },
+      {
+        "limitation": "AI models can be opaque 'black boxes', data privacy concerns, bias, and lack of explainability persist, and UX decision-making may be misled if not rigorously validated.",
+        "count": 1
+      },
+      {
+        "limitation": "Automated UX evaluation may not cover subjective measurements, such as user satisfaction.",
+        "count": 1
+      },
+      {
+        "limitation": "Automated UX evaluation may not be directly applicable to all types of applications, such as desktop computer applications.",
+        "count": 1
+      }
+    ],
+    "research_gaps": [
+      "Need deeper cross-paper synthesis and validation."
+    ],
+    "models_used": {
+      "llama-3.1-8b-instant": 3
+    }
+  },
+  "failures": [
+    {
+      "file": "automated ux 2.pdf",
+      "error": "Failed to execute command: request timeout: command execution timeout"
+    },
+    {
+      "file": "Automated-User-Experience-Tool-Development-for-Mobile-Application.pdf",
+      "error": "Failed to execute command: HTTPSConnectionPool(host='proxy.app.daytona.io', port=443): Read timed out. (read timeout=604.999691199977)"
+    }
+  ]
+}

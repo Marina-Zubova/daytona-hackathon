@@ -1,0 +1,4 @@
+daytona
+python-dotenv
+pymupdf
+openai
